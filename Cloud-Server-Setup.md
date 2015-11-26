@@ -1,3 +1,4 @@
+1. I used Ubuntu 14.04 servers.
 1. `apt-get update` to fetch the most recent list of available packages
 1. `apt-get install firefox xvfb tmux git python-pip htop ncdu` to install dependencies
 1. `git clone https://github.com/tomreece/pucauto.git` to clone this repository
