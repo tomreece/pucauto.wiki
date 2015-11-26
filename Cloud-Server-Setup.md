@@ -5,7 +5,7 @@
 1. `pip install -r requirements.txt`
 1. `Xvfb &` to start Xvfb in the background
 1. `tmux` to start a tmux session which will continue to run when you disconnect from the server
-1. `export DISPLAY=:0` so Firefox knows which Xvfb display to use
+1. In the `tmux` session, run `export DISPLAY=:0` so Firefox knows which Xvfb display to use
 1. `./startup.sh` to start Pucauto
 1. `ctrl + b then press d` to detach from the tmux session (it will continue to run)
 1. You can now exit your ssh session to the server.
