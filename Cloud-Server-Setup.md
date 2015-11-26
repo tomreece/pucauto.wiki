@@ -1,0 +1,11 @@
+1. `sudo apt-get install firefox xvfb tmux git python-pip htop ncdu` to install dependencies
+1. `git clone https://github.com/tomreece/pucauto.git` to clone this repository
+1. `cd pucauto`
+1. `sudo pip install -r requirements.txt`
+1. `Xvfb &` to start Xvfb in the background
+1. `tmux` to start a tmux session which will continue to run when you disconnect from the server
+1. `export DISPLAY=:0` so Firefox knows which Xvfb display to use
+1. `./startup.sh` to start Pucauto
+1. `ctrl + b then press d` to detach from the tmux session (it will continue to run)
+1. You can now exit your ssh session to the server.
+1. When you reconnect to the server later, `tmux at` to re-attach to the tmux session you started earlier and Pucauto will still be running.
