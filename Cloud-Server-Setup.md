@@ -6,7 +6,7 @@
 1. `pip install -r requirements.txt`
 1. `cp config.example.json config.json`
 1. `emacs -nw config.json` and enter credentials, min_value, hours_to_run, etc
-1. `CTRL-X CTRL-S` to save then `CTRL-X CTRL-C` to quit emacs
+1. `ctrl + x ctrl + s` to save then `ctrl + x ctrl + c` to quit emacs
 1. `Xvfb &` to start Xvfb in the background
 1. `tmux` to start a tmux session which will continue to run when you disconnect from the server
 1. In the `tmux` session, run `export DISPLAY=:0` so Firefox knows which Xvfb display to use
