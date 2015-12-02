@@ -1,4 +1,4 @@
-1. I used Ubuntu 14.04 servers from RackSpace. Alternatives include Amazon Web Services, Azure, and Linode.
+1. I used Ubuntu 14.04 servers from RackSpace.
 1. `apt-get update` to fetch the most recent list of available packages
 1. `apt-get install firefox xvfb tmux git python-pip htop ncdu emacs` to install dependencies and useful server maintenance tools
 1. `git clone https://github.com/tomreece/pucauto.git` to clone this repository
