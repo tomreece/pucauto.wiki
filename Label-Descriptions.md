@@ -1,4 +1,4 @@
-For Magic-themed fun, I use these labels to define **priority** of issues:
+For Magic-themed fun, I use these labels to define **_priority_** of issues:
 * Common
 * Uncommon
 * Rare
