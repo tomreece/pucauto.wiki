@@ -1,1 +1,1 @@
-Use the sidebar over there --> to find some content bro.
+Use the sidebar over there --> to find something to read.
